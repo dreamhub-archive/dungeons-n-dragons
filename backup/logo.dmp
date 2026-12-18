@@ -1,0 +1,21 @@
+"a" = (/obj/logo{tag = ""; icon_state = "0,1"},/turf,/area)
+"b" = (/obj/logo{tag = ""; icon_state = "1,1"},/turf,/area)
+"c" = (/obj/logo{tag = ""; icon_state = "2,1"},/turf,/area)
+"d" = (/obj/logo{tag = ""; icon_state = "3,1"},/turf,/area)
+"e" = (/obj/logo{tag = ""; icon_state = "4,1"},/turf,/area)
+"f" = (/obj/logo{tag = ""; icon_state = "5,1"},/turf,/area)
+"g" = (/obj/logo{tag = ""; icon_state = "6,1"},/turf,/area)
+"h" = (/obj/logo{tag = ""; icon_state = "7,1"},/turf,/area)
+"i" = (/obj/logo{tag = ""; icon_state = "0,0"},/turf,/area)
+"j" = (/obj/logo{tag = ""; icon_state = "1,0"},/turf,/area)
+"k" = (/obj/logo{tag = ""; icon_state = "2,0"},/turf,/area)
+"l" = (/obj/logo{tag = ""; icon_state = "3,0"},/turf,/area)
+"m" = (/obj/logo{tag = ""; icon_state = "4,0"},/turf,/area)
+"n" = (/obj/logo{tag = ""; icon_state = "5,0"},/turf,/area)
+"o" = (/obj/logo{tag = ""; icon_state = "6,0"},/turf,/area)
+"p" = (/obj/logo{tag = ""; icon_state = "7,0"},/turf,/area)
+
+(1,1,1) = {"
+abcdefgh
+ijklmnop
+"}

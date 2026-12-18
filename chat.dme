@@ -1,0 +1,60 @@
+// DM Environment file for chat.dme.
+// All manual changes should be made outside the BEGIN_ and END_ blocks.
+// New source code should be placed in .dm files: choose File/New --> Code File.
+
+// BEGIN_INTERNALS
+// END_INTERNALS
+// BEGIN_FILE_DIR
+#define FILE_DIR .
+#define FILE_DIR "backup"
+#define FILE_DIR "players"
+#define FILE_DIR "players/a"
+#define FILE_DIR "players/b"
+#define FILE_DIR "players/c"
+#define FILE_DIR "players/d"
+#define FILE_DIR "players/e"
+#define FILE_DIR "players/f"
+#define FILE_DIR "players/g"
+#define FILE_DIR "players/h"
+#define FILE_DIR "players/j"
+#define FILE_DIR "players/k"
+#define FILE_DIR "players/l"
+#define FILE_DIR "players/m"
+#define FILE_DIR "players/n"
+#define FILE_DIR "players/p"
+#define FILE_DIR "players/r"
+#define FILE_DIR "players/s"
+#define FILE_DIR "players/t"
+#define FILE_DIR "players/u"
+#define FILE_DIR "players/v"
+#define FILE_DIR "players/w"
+#define FILE_DIR "players/x"
+#define FILE_DIR "players/z"
+// END_FILE_DIR
+
+// BEGIN_PREFERENCES
+// END_PREFERENCES
+
+// BEGIN_INCLUDE
+#include "admincode.dm"
+#include "Armours.dm"
+#include "battlesys.dm"
+#include "Charsave.dm"
+#include "chat.dm"
+#include "chatprot.dm"
+#include "food.dm"
+#include "hubscore.dm"
+#include "monsters.dm"
+#include "msgBoard.dm"
+#include "msgRoom.dm"
+#include "replaceText.dm"
+#include "s_smileys.dm"
+#include "shops.dm"
+#include "skills.dm"
+#include "spells.dm"
+#include "stats.dm"
+#include "submitLink.dm"
+#include "weapons.dm"
+#include "logo.dmp"
+// END_INCLUDE
+
